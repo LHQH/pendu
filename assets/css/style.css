@@ -1,0 +1,60 @@
+body {
+    background-color: ivory;
+    position: relative;
+}
+
+
+
+.homeScreen {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    padding-top: 200px;
+    font-size: 2em;
+    color: rgb(126, 172, 36);
+}
+
+
+
+#man {
+    position: absolute;
+    top: 100px;
+    left: 500px;
+    z-index: 50;
+}
+
+#gameScreen {
+    color: rgb(126, 172, 36);
+    display: flex;
+}
+
+#word {
+    display: flex;
+    justify-content: center;
+    font-size: 2em;
+    padding-bottom: 30px;
+}
+
+
+#choosenLetter {
+    position: relative;
+    display: flex;
+    font-size: 1.5em;
+
+}
+
+#endScreen {
+    font-size: 2em;
+    text-align: center;
+    align-items: center;
+    color: rgb(198, 67, 6);
+}
+
+#winScreen {
+    font-size: 2em;
+    text-align: center;
+
+    color: rgb(126, 172, 36);
+}
